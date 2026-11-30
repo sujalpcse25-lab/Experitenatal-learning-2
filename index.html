@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CS25048 Sujal Pandole</title>
+
+  <link rel="stylesheet" href="tailwind.min.css">
+  <style>
+    html{scroll-behavior:smooth}
+    body{font-family:'Space Grotesk',system-ui,sans-serif}
+    /* fallback in case your tailwind.min.css lacks arbitrary-value classes */
+    .bg-navy{background:#14213d}
+    .text-navy{color:#14213d}
+    .hero{background:linear-gradient(135deg,#14213d,#1f3a6e)}
+    .done{text-decoration:line-through;opacity:.5}
+    details summary{cursor:pointer;font-weight:700}
+    .err{color:#dc2626;font-size:.8rem;margin-top:2px}
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+  <!--NAVIGATION BAR-->
+  <header class="sticky top-0 z-10 bg-navy text-white shadow">
+    <nav class="max-w-6xl mx-auto flex flex-wrap items-center justify-between px-4 py-3 gap-2" aria-label="Main">
+      <a href="#HOME" class="text-xl font-bold text-amber-400">Online Job Portal</a>
+      <ul class="flex flex-wrap gap-x-4 gap-y-1 text-sm">
+        <li><a class="hover:text-amber-400" href="#Connections">Make Connection</a></li>
+        <li><a class="hover:text-amber-400" href="#Jobs">Find Job</a></li>
+        <li><a class="hover:text-amber-400" href="#FAQ">FAQ ?</a></li>
+        <li><a class="hover:text-amber-400" href="#Register">Registration</a></li>
+        <li><a class="hover:text-amber-400" href="#Tasks">TO-DO-List</a></li>
+        <li><a class="hover:text-amber-400" href="#profile">About Developer</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="HOME">
+
+    <!--HERO-->
+    <section id="hire" class="hero text-white" style="background-image:linear-gradient(rgba(20,33,61,.88),rgba(31,58,110,.88)),url('images/hero.jpg');background-size:cover;background-position:center">
+      <div class="max-w-4xl mx-auto px-6 py-20 text-center">
+        <p class="inline-block border border-amber-400 text-amber-400 rounded-full px-4 py-1 text-sm mb-6">WE ARE HIRING</p>
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight">Online Job Portal</h1>
+        <p class="mt-4 text-lg text-slate-200 max-w-2xl mx-auto">
+          Your graduation year is over, and now the stage is yours — this is where your skills become our future.
+          Register your account on our website and GET YOUR LUCK!
+        </p>
+        <div class="mt-6 flex flex-wrap justify-center gap-4 text-sm">
+          <span class="bg-white/10 rounded-lg px-4 py-2" style="background:rgba(255,255,255,.1)">From 1 JANUARY to 15 JANUARY 2027</span>
+          <span class="bg-white/10 rounded-lg px-4 py-2" style="background:rgba(255,255,255,.1)">AT Coffee Maker Shop</span>
+          <span class="bg-white/10 rounded-lg px-4 py-2" style="background:rgba(255,255,255,.1)">9:00 AM to 4:00 PM</span>
+        </div>
+        <div class="mt-8 flex flex-wrap justify-center gap-4">
+          <a href="#Register" class="bg-amber-400 text-navy font-bold px-6 py-3 rounded-lg hover:bg-amber-300">Register now</a>
+          <a href="#FAQ" class="border-2 border-white px-6 py-3 rounded-lg hover:bg-white hover:text-navy">Read the FAQ</a>
+        </div>
+      </div>
+    </section>
+
+    <!--CONNECTIONS-->
+    <section id="Connections" class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-3xl font-bold mb-2">Make Connections</h2>
+      <p class="text-slate-600 mb-8">Meet recruiters and fellow graduates at our event.</p>
+      <div class="flex flex-col md:flex-row gap-6">
+        <div class="flex-1 bg-white rounded-xl border p-5">
+          <img src="pexels-anntarazevich-5598299.jpg" alt="Meeting recruiters" class="w-full h-40 object-cover rounded-lg mb-3" onerror="this.outerHTML='<div class=&quot;text-4xl mb-2&quot;>🤝</div>'">
+          <h3 class="font-bold">Meet Recruiters</h3>
+          <p class="text-sm text-slate-600">Talk directly with HR teams from top companies.</p>
+        </div>
+        <div class="flex-1 bg-white rounded-xl border p-5">
+          <img src="pexels-misbaa-eri-426041722-31709104.jpg" alt="Networking" class="w-full h-40 object-cover rounded-lg mb-3" onerror="this.outerHTML='<div class=&quot;text-4xl mb-2&quot;>👥</div>'">
+          <h3 class="font-bold">Network with Peers</h3>
+          <p class="text-sm text-slate-600">Share ideas and referrals with other graduates.</p>
+        </div>
+        <div class="flex-1 bg-white rounded-xl border p-5">
+          <img src="pexels-tima-miroshnichenko-5439433.jpg" alt="Career talk" class="w-full h-40 object-cover rounded-lg mb-3" onerror="this.outerHTML='<div class=&quot;text-4xl mb-2&quot;>🎤</div>'">
+          <h3 class="font-bold">Career Talks</h3>
+          <p class="text-sm text-slate-600">Sessions on resumes, interviews and growth.</p>
+        </div>
+      </div>
+    </section>
+
+    <!--JOBS-->
+    <section id="Jobs" class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-3xl font-bold mb-2">Finding Your JOB</h2>
+      <p class="text-slate-600 mb-8">Through our online portal, register yourself to get hired by top companies.</p>
+      <div class="flex flex-col md:flex-row md:flex-wrap gap-6">
+
+        <article class="flex-1 md:basis-[calc(50%-12px)] lg:basis-[calc(25%-18px)] bg-white rounded-xl border overflow-hidden flex flex-col">
+          <div role="img" aria-label="Recruitment" class="w-full h-44 bg-gradient-to-br from-blue-200 to-blue-400 flex items-center justify-center text-7xl overflow-hidden">
+            <img src="images/pexels-anntarazevich-5598299.jpg" alt="Recruitment" class="w-full h-full object-cover" onerror="this.replaceWith('📋')">
+          </div>
+          <div class="p-4 flex flex-col flex-1">
+            <h3 class="font-bold">Recruitment Starts</h3>
+            <p class="text-sm text-slate-600 flex-1">till 5:00 PM today</p>
+            <div class="flex items-center justify-between mt-3"><span class="font-bold">₹3999</span>
+              <a href="#Register" class="bg-navy text-white text-sm px-3 py-1.5 rounded hover:bg-slate-700">Register</a></div>
+          </div>
+        </article>
+
+        <article class="flex-1 md:basis-[calc(50%-12px)] lg:basis-[calc(25%-18px)] bg-white rounded-xl border overflow-hidden flex flex-col">
+          <div class="w-full h-44 bg-gradient-to-br from-green-200 to-green-400 flex items-center justify-center text-7xl overflow-hidden"><img src="images/developer.jpg" alt="Software developer" class="w-full h-full object-cover" onerror="this.replaceWith('💻')"></div>
+          <div class="p-4 flex flex-col flex-1">
+            <h3 class="font-bold">Software Developer</h3>
+            <p class="text-sm text-slate-600 flex-1">Web &amp; app development roles for freshers.</p>
+            <div class="flex items-center justify-between mt-3"><span class="font-bold">₹4999</span>
+              <a href="#Register" class="bg-navy text-white text-sm px-3 py-1.5 rounded hover:bg-slate-700">Register</a></div>
+          </div>
+        </article>
+
+        <article class="flex-1 md:basis-[calc(50%-12px)] lg:basis-[calc(25%-18px)] bg-white rounded-xl border overflow-hidden flex flex-col">
+          <div class="w-full h-44 bg-gradient-to-br from-purple-200 to-purple-400 flex items-center justify-center text-7xl overflow-hidden"><img src="images/analyst.jpg" alt="Data analyst" class="w-full h-full object-cover" onerror="this.replaceWith('📊')"></div>
+          <div class="p-4 flex flex-col flex-1">
+            <h3 class="font-bold">Data Analyst</h3>
+            <p class="text-sm text-slate-600 flex-1">Work with data, dashboards and reports.</p>
+            <div class="flex items-center justify-between mt-3"><span class="font-bold">₹4499</span>
+              <a href="#Register" class="bg-navy text-white text-sm px-3 py-1.5 rounded hover:bg-slate-700">Register</a></div>
+          </div>
+        </article>
+
+        <article class="flex-1 md:basis-[calc(50%-12px)] lg:basis-[calc(25%-18px)] bg-white rounded-xl border overflow-hidden flex flex-col">
+          <div class="w-full h-44 bg-gradient-to-br from-amber-200 to-amber-400 flex items-center justify-center text-7xl overflow-hidden"><img src="images/designer.jpg" alt="UI/UX designer" class="w-full h-full object-cover" onerror="this.replaceWith('🎨')"></div>
+          <div class="p-4 flex flex-col flex-1">
+            <h3 class="font-bold">UI/UX Designer</h3>
+            <p class="text-sm text-slate-600 flex-1">Design beautiful, user-friendly interfaces.</p>
+            <div class="flex items-center justify-between mt-3"><span class="font-bold">₹3499</span>
+              <a href="#Register" class="bg-navy text-white text-sm px-3 py-1.5 rounded hover:bg-slate-700">Register</a></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!--FAQ-->
+    <section id="FAQ" class="max-w-3xl mx-auto px-4 py-16">
+      <h2 class="text-3xl font-bold mb-6">Frequently Asked Questions</h2>
+      <div class="space-y-3">
+        <details class="bg-white border rounded-lg p-4">
+          <summary>Who can register?</summary>
+          <p class="mt-2 text-sm text-slate-600">Any graduate who has completed their degree can register.</p>
+        </details>
+        <details class="bg-white border rounded-lg p-4">
+          <summary>What documents do I need?</summary>
+          <p class="mt-2 text-sm text-slate-600">Bring your resume, ID proof and degree/marksheet copies.</p>
+        </details>
+        <details class="bg-white border rounded-lg p-4">
+          <summary>Where is the event held?</summary>
+          <p class="mt-2 text-sm text-slate-600">At Coffee Maker Shop, from 9:00 AM to 4:00 PM.</p>
+        </details>
+        <details class="bg-white border rounded-lg p-4">
+          <summary>What are the dates?</summary>
+          <p class="mt-2 text-sm text-slate-600">From 1 January to 15 January 2027.</p>
+        </details>
+      </div>
+    </section>
+
+    <!--REGISTRATION-->
+    <section id="Register" class="max-w-xl mx-auto px-4 py-16">
+      <h2 class="text-3xl font-bold mb-6">Registration</h2>
+      <form id="regForm" class="bg-white border rounded-xl p-6 space-y-4" novalidate>
+        <div>
+          <label class="block text-sm font-bold mb-1" for="name">Full Name</label>
+          <input id="name" type="text" class="w-full border rounded px-3 py-2" placeholder="Your name">
+          <p class="err" id="e-name"></p>
+        </div>
+        <div>
+          <label class="block text-sm font-bold mb-1" for="email">Email</label>
+          <input id="email" type="email" class="w-full border rounded px-3 py-2" placeholder="you@example.com">
+          <p class="err" id="e-email"></p>
+        </div>
+        <div>
+          <label class="block text-sm font-bold mb-1" for="phone">Phone</label>
+          <input id="phone" type="tel" class="w-full border rounded px-3 py-2" placeholder="10-digit number">
+          <p class="err" id="e-phone"></p>
+        </div>
+        <div>
+          <label class="block text-sm font-bold mb-1" for="job">Job Role</label>
+          <select id="job" class="w-full border rounded px-3 py-2">
+            <option value="">-- Select --</option>
+            <option>Software Developer</option>
+            <option>Data Analyst</option>
+            <option>UI/UX Designer</option>
+          </select>
+          <p class="err" id="e-job"></p>
+        </div>
+        <button type="submit" class="w-full bg-amber-400 text-navy font-bold py-3 rounded-lg hover:bg-amber-300">Submit</button>
+        <p id="success" class="text-green-600 font-bold text-center"></p>
+      </form>
+    </section>
+
+    <!--TO-DO LIST-->
+    <section id="Tasks" class="max-w-xl mx-auto px-4 py-16">
+      <h2 class="text-3xl font-bold mb-6">TO-DO-List</h2>
+      <div class="bg-white border rounded-xl p-6">
+        <div class="flex gap-2 mb-4">
+          <input id="taskInput" type="text" class="flex-1 border rounded px-3 py-2" placeholder="Add a task (e.g. Update resume)">
+          <button id="addBtn" class="bg-navy text-white px-4 rounded hover:bg-slate-700">Add</button>
+        </div>
+        <ul id="taskList" class="space-y-2"></ul>
+      </div>
+    </section>
+
+    <!--ABOUT DEVELOPER-->
+    <section id="profile" class="max-w-3xl mx-auto px-4 py-16">
+      <h2 class="text-3xl font-bold mb-6">About Developer</h2>
+      <div class="bg-white border rounded-xl p-6 flex flex-col md:flex-row gap-6 items-center">
+        <div class="w-28 h-28 rounded-full bg-navy text-amber-400 flex items-center justify-center text-4xl font-bold overflow-hidden shrink-0"><img src="images/profile.jpg" alt="Sujal Pandole" class="w-full h-full object-cover" onerror="this.replaceWith('SP')"></div>
+        <div>
+          <h3 class="text-xl font-bold">Sujal Pandole</h3>
+          <p class="text-sm text-slate-600">Roll No: CS25048</p>
+          <p class="mt-2 text-slate-700">Computer Science student passionate about web development. This portal was built using HTML, Tailwind CSS and JavaScript.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-navy text-slate-300 text-center text-sm py-6">
+    &copy; 2026 Online Job Portal &bull; CS25048 Sujal Pandole
+  </footer>
+
+  <script>
+    // ---------- Registration validation ----------
+    const form = document.getElementById('regForm');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const v = id => document.getElementById(id).value.trim();
+      const set = (id, msg) => document.getElementById('e-' + id).textContent = msg;
+      let ok = true;
+
+      if (v('name').length < 3) { set('name', 'Enter your full name'); ok = false; } else set('name', '');
+      if (!/^\S+@\S+\.\S+$/.test(v('email'))) { set('email', 'Enter a valid email'); ok = false; } else set('email', '');
+      if (!/^\d{10}$/.test(v('phone'))) { set('phone', 'Enter a 10-digit phone number'); ok = false; } else set('phone', '');
+      if (!v('job')) { set('job', 'Please select a job role'); ok = false; } else set('job', '');
+
+      const s = document.getElementById('success');
+      if (ok) { s.textContent = 'Registration successful, ' + v('name') + '! 🎉'; form.reset(); }
+      else s.textContent = '';
+    });
+
+    // ---------- To-do list ----------
+    const input = document.getElementById('taskInput');
+    const list = document.getElementById('taskList');
+
+    function addTask() {
+      const text = input.value.trim();
+      if (!text) return;
+      const li = document.createElement('li');
+      li.className = 'flex items-center justify-between border rounded px-3 py-2';
+      const span = document.createElement('span');
+      span.textContent = text;
+      span.style.cursor = 'pointer';
+      span.onclick = () => span.classList.toggle('done');
+      const del = document.createElement('button');
+      del.textContent = '✕';
+      del.className = 'text-red-500 font-bold';
+      del.onclick = () => li.remove();
+      li.append(span, del);
+      list.appendChild(li);
+      input.value = '';
+    }
+    document.getElementById('addBtn').addEventListener('click', addTask);
+    input.addEventListener('keydown', e => { if (e.key === 'Enter') addTask(); });
+  </script>
+</body>
+</html>
